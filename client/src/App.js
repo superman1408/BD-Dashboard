@@ -44,8 +44,8 @@ const App = () => {
           }}
         >
           <img src={LOGO} alt="logo" style={{ width: "185px" }} />
-          <Fab
-            // onClick={fireCrackers}
+          {/* <Fab
+            onClick={fireCrackers}
             sx={{
               position: "absolute",
               top: 20,
@@ -73,7 +73,7 @@ const App = () => {
                 objectFit: "cover",
               }}
             />
-          </Fab>
+          </Fab> */}
         </div>
         {/* )} */}
       </header>
